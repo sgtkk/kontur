@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 170" fill="none" stroke="#151412" stroke-width="4.3">
+<title>Контур</title>
+<g stroke="#b62633">
+<path d="M2 88H80M123 88H420M25 165L86 103M117 73L186 4" stroke-width="3.5"/>
+<circle cx="101" cy="88" r="21"/>
+</g>
+<path d="M4 27v96m0-16 46-80M24 72l40 64h37a48 48 0 1 0-48-48m49-48h63v96m0-39h61m0-70v109h124V40h29a30 30 0 1 1 0 60h-29m-126-72h53l30 59m32-60-50 96m-40-95v95"/>
+</svg>
+
